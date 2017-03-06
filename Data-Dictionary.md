@@ -1,8 +1,7 @@
 
-lasd_2010_2015_bookings2
 
 
-| noreleasedate       | Code | Detail|
+| lasd_2010_2015_bookings2    | Code | Detail|
 | -------------       | ---  | ----- |
 | _noreleasedate      | 0|  untouched|
 | _noreleasedate      | 1|  release date has been added  |
