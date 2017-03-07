@@ -64,4 +64,5 @@ Object example:
 	}
 
 
-This way, everything within the project can be accessed by simple outputting the mdbla object.
+This way, everything within the project can be accessed by simple outputting the mdbla object. Some useful commands to try out when the site is up:
+
