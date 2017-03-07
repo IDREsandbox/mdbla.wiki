@@ -40,12 +40,12 @@ The map library.
 ### Javascript
 There are five javascript files that are central to the project.
 
-`	<!-- mdbla javascript -->`
-	`<script src="js/mdbla.config.js"></script>`
-	`<script src="js/mdbla.query.js"></script>`
-	`<script src="js/mdbla.map.js"></script>`
-	`<script src="js/mdbla.create.js"></script>`
-	`<script src="js/mdbla.display.js"></script>`
+`	<!-- mdbla javascript -->`  
+	`<script src="js/mdbla.config.js"></script>`  
+	`<script src="js/mdbla.query.js"></script>`  
+	`<script src="js/mdbla.map.js"></script>`  
+	`<script src="js/mdbla.create.js"></script>`  
+	`<script src="js/mdbla.display.js"></script>`  
 
 As the project is based on the mdbla object namespace, all relevant variables, arrays, objects, and functions are written inside the mdbla namespace. For example, variables are defined as:
 
