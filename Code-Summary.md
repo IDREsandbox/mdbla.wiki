@@ -38,14 +38,8 @@ The map library.
 1. jQuery
 
 ### Javascript
-There are five javascript files that are central to the project.
 
-`	<!-- mdbla javascript -->`  
-	`<script src="js/mdbla.config.js"></script>`  
-	`<script src="js/mdbla.query.js"></script>`  
-	`<script src="js/mdbla.map.js"></script>`  
-	`<script src="js/mdbla.create.js"></script>`  
-	`<script src="js/mdbla.display.js"></script>`  
+#### Introduction
 
 As the project is based on the mdbla object namespace, all relevant variables, arrays, objects, and functions are written inside the mdbla namespace. For example, variables are defined as:
 
@@ -64,5 +58,25 @@ Object example:
 	}
 
 
-This way, everything within the project can be accessed by simple outputting the mdbla object. Some useful commands to try out when the site is up:
+This way, everything within the project can be accessed by simple outputting the mdbla object. Some useful commands to try out (using the console) when the site is up:
+
+`mdbla.data` - stores all the data retrieved from the carto database
+`mdbla.highlightedData` - stores the data of the currently highlighted polygon
+
+#### Files
+There are five javascript files that are central to the project.
+
+`	<!-- mdbla javascript -->`  
+	`<script src="js/mdbla.config.js"></script>`  
+	`<script src="js/mdbla.query.js"></script>`  
+	`<script src="js/mdbla.map.js"></script>`  
+	`<script src="js/mdbla.create.js"></script>`  
+	`<script src="js/mdbla.display.js"></script>`  
+
+##### mdbla.config.js  
+
+The config file lists all the parameters that are used under the mdbla namespace.
+
+##### mdbla.query.js
+
 
