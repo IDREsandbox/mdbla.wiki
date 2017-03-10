@@ -75,8 +75,22 @@ There are five javascript files that are central to the project.
 
 ##### mdbla.config.js  
 
-The config file lists all the parameters that are used under the mdbla namespace.
+The config file lists all the parameters that are used under the mdbla namespace. It includes default values for geographies (mdbla.geography), police departments (mdbla.department), and cartoDB layers.
 
 ##### mdbla.query.js
 
+Once the parameters have been configured, this file initiates the carto map (mdbla.map). Once the map is instantiated, the following functions are triggered:
 
+- mdbla.cartoSQL()
+
+This function sends a request to carto to grab the data for the given geography which is stored as mdble.geography (the default is in the config.js file "LASDNeigbhorhoods").
+
+##### mdbla.map.js
+
+This file stores the function relevant to the map behavior. Notable functions are:
+
+- mdbla.setMap()  
+
+setMap generates and draws the carto layer that goes on top of the base map. It includes the pre-rendered jail data as configured in the carto platform. It also instructs on what to do when a user clicks on a feature, and hovers on a feature.
+
+##### mdbla.create.js
