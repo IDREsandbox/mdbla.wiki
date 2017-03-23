@@ -22,6 +22,8 @@ No changes will take effect unless the map is REPUBLISHED:
 ```
 
 ### Style
+The style defines the choropleth settings for the map. Switch to CartoCSS mode and enter the following:
+
 ```css
 #layer{
 	polygon-fill: #F7F7F7;
@@ -46,3 +48,5 @@ No changes will take effect unless the map is REPUBLISHED:
 	polygon-fill: #F7F7F7;
 }
 ```
+
+There are 5 "buckets" with the top bucket being bright red. These are the "million dollar" regions. Depending on the layer being displayed, the breakdowns will differ. Make sure to set the divisions adequately for each layer (discuss this with team for consensus). 
