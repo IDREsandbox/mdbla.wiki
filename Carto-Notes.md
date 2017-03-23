@@ -7,6 +7,7 @@
 No changes will take effect unless the map is REPUBLISHED:
 * Click on "LINK" under the title
 * Click on "UPDATE"
+* Do this every time you make a change
 
 ### Popup
 * Click: set to NONE  
