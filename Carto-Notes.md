@@ -14,32 +14,34 @@ No changes will take effect unless the map is REPUBLISHED:
 * Hover: Due to a carto bug, hover must be turned on initially. All variables need to be checked on. Once the layer shows up on the site, come back and switch to HTML mode. Get rid of everything inside the two outer divs:
 
 ```html
-	<div class="CDB-Tooltip CDB-Tooltip--isLight">
-		<ul class="CDB-Tooltip-list">
-		</ul>
-	</div>
+<div class="CDB-Tooltip CDB-Tooltip--isLight">
+	<ul class="CDB-Tooltip-list">
+	</ul>
+</div>
 ```
 
 ### Style
-	#layer{
-		polygon-fill: #F7F7F7;
-		polygon-opacity: 0.8;
-		line-color: #000000;
-		line-width: 0.5;
-		line-opacity: 0.5;
-	}
-	#layer [ _cost <= 10000000000] {
-		polygon-fill: #e31a1c;
-	}
-	#layer [ _cost <= 200000000] {
-		polygon-fill: #636363;
-	}
-	#layer [ _cost <= 100000000] {
-		polygon-fill: #969696;
-	}
-	#layer [ _cost <= 50000000] {
-		polygon-fill: #CCCCCC;
-	}
-	#layer [ _cost <= 10000000] {
-		polygon-fill: #F7F7F7;
-	}
+```css
+#layer{
+	polygon-fill: #F7F7F7;
+	polygon-opacity: 0.8;
+	line-color: #000000;
+	line-width: 0.5;
+	line-opacity: 0.5;
+}
+#layer [ _cost <= 10000000000] {
+	polygon-fill: #e31a1c;
+}
+#layer [ _cost <= 200000000] {
+	polygon-fill: #636363;
+}
+#layer [ _cost <= 100000000] {
+	polygon-fill: #969696;
+}
+#layer [ _cost <= 50000000] {
+	polygon-fill: #CCCCCC;
+}
+#layer [ _cost <= 10000000] {
+	polygon-fill: #F7F7F7;
+}
+```
