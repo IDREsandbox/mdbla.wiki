@@ -9,7 +9,7 @@ No changes will take effect unless the map is REPUBLISHED:
 * Click on "UPDATE"
 
 ### Popup
-* Click: none*
+* Click: set to NONE
 ** IMPORTANT NOTE: Due to a carto bug, the first time the map is created, click must be turned on with all variables checked on. Check that the layer shows up on the website, and then come back and turn it off
 * Hover: Due to a carto bug, hover must be turned on initially. All variables need to be checked on. Once the layer shows up on the site, come back and switch to HTML mode. Get rid of everything inside the two outer divs:
 
