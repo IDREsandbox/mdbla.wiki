@@ -1,11 +1,11 @@
-** Spatial join to add region slug to booking tables
+## Spatial join to add region slug to booking tables
 ```sql
 UPDATE lasd_2010_2015_bookings2 a 
 SET region = b.slug from lasd_bookings_by_region b 
 WHERE ST_contains(b.the_geom,a.the_geom)
 ```
 
-** Spatial join to add neighborhood slug to bookings data
+## Spatial join to add neighborhood slug to bookings data
 ```sql
 	SELECT 
 	b.cartodb_id,
@@ -65,7 +65,7 @@ WHERE ST_contains(b.the_geom,a.the_geom)
 	FROM lasd_2010_2015_bookings as b, la_county_neighborhood_v5 as n 
 	WHERE ST_Intersects(b.the_geom, n.the_geom) 
 ```
-** Add summarized data to neighborhoods
+## Add summarized data to neighborhoods
 ```sql
 	SELECT 
 	sum(b._jaildays) as _jaildays,
