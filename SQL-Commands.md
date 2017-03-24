@@ -1,7 +1,7 @@
 ## Spatial join to add region slug to booking tables
 ```sql
-UPDATE lasd_2010_2015_bookings2 a 
-SET region = b.slug from lasd_bookings_by_region b 
+UPDATE lasd_2010_2015_bookings a 
+SET region = b.slug from lasd_2010_2015_by_regions b 
 WHERE ST_contains(b.the_geom,a.the_geom)
 ```
 
