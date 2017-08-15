@@ -3,6 +3,7 @@ Perform the following sql command in carto
 1. open the all_2010_2015_by_neighborhoods (and regions)
 1. switch to sql mode
 
+### neighborhoods
 ```sql
 UPDATE all_2010_2015_by_neighborhoods a
 
@@ -51,7 +52,27 @@ lasd_2010_2015_by_neighborhoods lasd
 
 WHERE a.slug = lapd.slug AND a.slug = lasd.slug
 ```
+### regions
+```sql
+UPDATE all_2010_2015_by_regions a
 
+SET 
+_race_o2 = lapd._race_o2 + lasd._race_o2,
+_bookings = lapd._bookings + lasd._bookings,
+_jaildays = lapd._jaildays + lasd._jaildays,
+_race_b = lapd._race_b + lasd._race_b,
+_race_w = lapd._race_w + lasd._race_w,
+_race_h = lapd._race_h + lasd._race_h,
+_sex_f = lapd._sex_f + lasd._sex_f,
+_sex_m = lapd._sex_m + lasd._sex_m,
+_cost = lapd._cost + lasd._cost
+
+FROM 
+lapd_2010_2015_by_regions lapd,
+lasd_2010_2015_by_regions lasd
+
+WHERE a.region = lapd.region AND a.region = lasd.region
+```
 
 ## Spatial join to add region slug to booking tables
 ```sql
