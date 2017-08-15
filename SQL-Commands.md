@@ -1,3 +1,58 @@
+## Combine data from multiple PD's to the "all" table
+Perform the following sql command in carto
+1. open the all_2010_2015_by_neighborhoods (and regions)
+1. switch to sql mode
+
+```sql
+UPDATE all_2010_2015_by_neighborhoods a
+
+SET 
+_sex_m = lapd._sex_m + lasd._sex_m, 
+_sex_f = lapd._sex_f + lasd._sex_f, 
+_race_w = lapd._race_w + lasd._race_w, 
+_race_p = lapd._race_p + lasd._race_p, 
+_race_o2 = lapd._race_o2 + lasd._race_o2, 
+_race_o = lapd._race_o + lasd._race_o, 
+_race_j = lapd._race_j + lasd._race_j, 
+_race_i = lapd._race_i + lasd._race_i, 
+_race_h = lapd._race_h + lasd._race_h, 
+_race_f = lapd._race_f + lasd._race_f, 
+_race_c = lapd._race_c + lasd._race_c, 
+_race_b = lapd._race_b + lasd._race_b, 
+_cost_old = lapd._cost_old + lasd._cost_old, 
+/* 
+
+	_charges doesn't exist for LAPD
+
+_charge_o = lapd._charge_o + lasd._charge_o, 
+_charge_m = lapd._charge_m + lasd._charge_m, 
+_charge_i = lapd._charge_i + lasd._charge_i, 
+_charge_f = lapd._charge_f + lasd._charge_f, 
+_charge_d = lapd._charge_d + lasd._charge_d, 
+
+*/
+
+_bookings = lapd._bookings + lasd._bookings, 
+
+/*
+	these don't exist in LAPD either
+
+_cost_lapd = lapd._cost_lapd + lasd._cost_lapd, 
+_bookings2 = lapd._bookings2 + lasd._bookings2, 
+
+*/
+
+_cost = lapd._cost + lasd._cost, 
+_jaildays = lapd._jaildays + lasd._jaildays
+
+FROM 
+lapd_2010_2015_by_neighborhoods lapd,
+lasd_2010_2015_by_neighborhoods lasd
+
+WHERE a.slug = lapd.slug AND a.slug = lasd.slug
+```
+
+
 ## Spatial join to add region slug to booking tables
 ```sql
 UPDATE lapd_2010_2015_bookings a 
