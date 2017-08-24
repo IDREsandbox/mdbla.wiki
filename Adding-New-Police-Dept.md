@@ -78,6 +78,6 @@ Carto map Preparations
 ```
 1. Next change pop-up, choose hover setting light
 1. select all, change to html view
-1. delete rows between <h3> except for <li>  and apply (while work on later)
+1. delete rows between h3 to h3  except for li and apply (will clarify later)
 1. click link and set to only accessible with link
 1. copy all text after builder/ [it's the api link to refer back to the map] 
