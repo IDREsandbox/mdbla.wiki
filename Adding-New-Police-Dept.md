@@ -81,3 +81,24 @@ Carto map Preparations
 1. delete rows between h3 to h3  except for li and apply (will clarify later)
 1. click link and set to only accessible with link
 1. copy all text after builder/ [it's the api link to refer back to the map] 
+
+Index.html on Sublime
+1. open index.html
+1. ctrl shift d or duplicate within the body on the following line 
+'''html
+<li><a href="#" id="button-LBPD">Long Beach Police Department (LBPD)</a></li>
+```
+1. rename LBPD and Long Beach with Dept name
+1. open mdbla.config.js
+1. add within line 61 mdbla.departments = ['ALL','LASD','LAPD','LBPD',]; the PD name
+1. add bookings table in line 86 of mdbla.cartoBookingsTable = {
+1. within  mdbla.cartoLayerTable = { add the departments neighborhood and regions table names 
+1. within the mdbla.cartoLayerMap = { add the api links for neighborhood and region [ the copied api mentioned in step 7 of Carto map preparations]
+
+Click function
+1. enable the click function within the mdbla.query.js file
+1. under ```html
+mdbla.clickFunctions = function()
+``` add the click function for the new department
+1. at the bottom of the code within the if statement add the else if code for the new department
+1. if everything has gone well you've successfully added the new maps onto MBHLA site and will be made available to public after being cleared by the Boss 
