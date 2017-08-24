@@ -98,7 +98,7 @@ Index.html on Sublime
 Click function
 1. enable the click function within the mdbla.query.js file
 1. under ```html
-mdbla.clickFunctions = function()
-``` add the click function for the new department
+mdbla.clickFunctions = function()```
+add the click function for the new department
 1. at the bottom of the code within the if statement add the else if code for the new department
 1. if everything has gone well you've successfully added the new maps onto MBHLA site and will be made available to public after being cleared by the Boss 
