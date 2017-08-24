@@ -43,7 +43,7 @@ Carto map Preparations
 
 1. create map with data set on carto
 1. click on map layer and change style design to following code and apply
-```html
+```css
 /*
 #layer {
   polygon-fill: ramp([_cost], (#f7f7f7, #cccccc, #969696, #636363, #252525), quantiles);
