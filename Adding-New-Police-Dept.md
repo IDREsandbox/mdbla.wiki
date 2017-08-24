@@ -85,7 +85,7 @@ Carto map Preparations
 Index.html on Sublime
 1. open index.html
 1. ctrl shift d or duplicate within the body on the following line 
-'''html
+```html
 <li><a href="#" id="button-LBPD">Long Beach Police Department (LBPD)</a></li>
 ```
 1. rename LBPD and Long Beach with Dept name
