@@ -80,7 +80,7 @@ Carto map Preparations
 1. select all, change to html view
 1. delete rows between h3 to h3  except for li and apply (will clarify later)
 1. click link and set to only accessible with link
-1. copy all text after builder/ [it's the api link to refer back to the map] 
+1. keep page open to be ready to copy all text after builder/ [it's the api link to refer back to the map] 
 
 Index.html on Sublime
 1. open index.html
@@ -93,7 +93,7 @@ Index.html on Sublime
 1. add within line 61 mdbla.departments = ['ALL','LASD','LAPD','LBPD',]; the PD name
 1. add bookings table in line 86 of mdbla.cartoBookingsTable = {
 1. within  mdbla.cartoLayerTable = { add the departments neighborhood and regions table names 
-1. within the mdbla.cartoLayerMap = { add the api links for neighborhood and region [ the copied api mentioned in step 7 of Carto map preparations]
+1. within the mdbla.cartoLayerMap = { add the api links for neighborhood and region [ the copied api mentioned in step 5 of Carto map preparations]
 
 Click function
 1. enable the click function within the mdbla.query.js file
