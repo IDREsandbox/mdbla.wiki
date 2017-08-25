@@ -1,6 +1,6 @@
 General edits and geocoding Steps
 
-1. create fields names [_sex_m,_sex_f,_charge_f,_charge_m,_charge_o,_race_b,_race_h,_race_w,_race_o2,]
+1. create fields names [ _sex_m, _sex_f, _charge_f, _charge_m, _charge_o, _race_b, _race_h, _race_w, _race_o2]
 1. filter race, gender, and charge into binary values 0 is false and 1 is true
 1. calculate days in jail [release date - arrest date]
 1. calculate day in jail cost [total department budget/ total jail days = day in jail cost]
