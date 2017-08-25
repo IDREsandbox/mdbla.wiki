@@ -19,7 +19,14 @@ update ccpd_2010_2015_by_regions ccpd
 set the_geom = lapd.the_geom
 from lapd_2010_2015_by_regions lapd
 where ccpd.region = lapd.region 
+
+update ccpd_2010_2015_by_neighborhoods ccpd
+set the_geom = lapd.the_geom
+from lapd_2010_2015_by_neighborhoods lapd
+where ccpd.slug = lapd.slug
+
 ```
+
 2. Create the pop2010 field to neighborhoods, set to number and update  
 
 ```sql
