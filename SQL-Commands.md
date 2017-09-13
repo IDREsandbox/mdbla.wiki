@@ -4,6 +4,8 @@ _Last edited 8/15/2017_
 Perform the following sql command in carto
 1. open the all_2010_2015_by_neighborhoods (and regions)
 1. switch to sql mode
+1. third item
+1. fourth item
 
 ### neighborhoods
 ```sql
