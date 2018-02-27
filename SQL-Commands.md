@@ -144,7 +144,7 @@ WHERE ST_contains(b.the_geom,a.the_geom)
 	WHERE _jaildays < 1825 /* 5 years */
 	GROUP BY b.slug
 ```
-```
+```sql
 -- updating lasd data with binary columns
 update lasd_2012_2016_shp set "_race_o2" = 1 where race not IN ('W','H','B');
 update lasd_2012_2016_shp set "_race_o2" = 0 where race IN ('W','H','B');
