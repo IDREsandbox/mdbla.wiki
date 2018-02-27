@@ -144,3 +144,24 @@ WHERE ST_contains(b.the_geom,a.the_geom)
 	WHERE _jaildays < 1825 /* 5 years */
 	GROUP BY b.slug
 ```
+```
+-- updating lasd data with binary columns
+update lasd_2012_2016_shp set "_race_o2" = 1 where race not IN ('W','H','B');
+update lasd_2012_2016_shp set "_race_o2" = 0 where race IN ('W','H','B');
+update lasd_2012_2016_shp set "_race_b" = 1 where race = 'B';
+update lasd_2012_2016_shp set "_race_b" = 0 where NOT race = 'B';
+update lasd_2012_2016_shp set "_race_w" = 1 where  race = 'W';
+update lasd_2012_2016_shp set "_race_w" = 0 where not race = 'W';
+update lasd_2012_2016_shp set "_race_h" = 1 where race ='H';
+update lasd_2012_2016_shp set "_race_h" = 0 where not race = 'H';
+update lasd_2012_2016_shp set "_race_m" = 1  where "_sex_m" = 'M';
+update lasd_2012_2016_shp set "_race__m" = 0  where not "_sex_m" = 'M';
+update lasd_2012_2016_shp set "_race_f" = 1  where  "_sex_f" = 'F');
+update lasd_2012_2016_shp set "_race_f" = 0 where not "_sex_f" = 'F';
+update lasd_2012_2016_shp set "_charge_f" = 1  where charge_lev = 'F';
+update lasd_2012_2016_shp set "_charge_m" = 1  where charge_lev = 'M';
+update lasd_2012_2016_shp set "_charge_o" = 1  where charge_lev = 'O';
+update lasd_2012_2016_shp set "_charge_f" = 0  where not charge_lev = 'F';
+update lasd_2012_2016_shp set "_charge_m" = 0  where not charge_lev = 'M';
+update lasd_2012_2016_shp set "_charge_o" = 0  where not charge_lev = 'O'
+```
