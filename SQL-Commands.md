@@ -178,7 +178,7 @@ set
     "_race_w" = pra._race_w_sum,
     "_race_o2" = pra._race_o2_sum,
     "_jaildays" = pra._jaildays_sum,
-   -- "_cost" = pra._cost_sum,
+    "_cost" = pra._cost_sum,
     "_charge_f" = pra._charge_f_sum,
     "_charge_m" = pra._charge_m_sum,
     "_charge_o" = pra._charge_o_sum
@@ -193,7 +193,7 @@ from
             sum("_race_w") _race_w_sum,
             sum("_race_o2") _race_o2_sum,
             sum("_jaildays") _jaildays_sum,
-           -- sum("_cost") _cost_sum,
+            sum("_cost") _cost_sum,
             sum("_charge_f") _charge_f_sum,
             sum("_charge_m") _charge_m_sum,
             sum("_charge_o") _charge_o_sum
