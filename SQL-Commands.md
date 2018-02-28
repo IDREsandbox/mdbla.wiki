@@ -144,6 +144,7 @@ WHERE ST_contains(b.the_geom,a.the_geom)
 	WHERE _jaildays < 1825 /* 5 years */
 	GROUP BY b.slug
 ```
+## Adding Binary Columns to bookings arrests
 ```sql
 -- updating lasd data with binary columns
 update lasd_2012_2016_shp set "_race_o2" = 1 where race not IN ('W','H','B');
@@ -165,3 +166,38 @@ update lasd_2012_2016_shp set "_charge_f" = 0  where not charge_lev = 'F';
 update lasd_2012_2016_shp set "_charge_m" = 0  where not charge_lev = 'M';
 update lasd_2012_2016_shp set "_charge_o" = 0  where not charge_lev = 'O'
 ```
+ Summarizing Data by Neighborhoods
+```sql
+ update lapd_2012_2016_by_neighborhoods lapd_n
+set 
+    "_bookings" = pra._bookings_sum,
+    "_sex_m" = pra._sex_m_sum,
+    "_sex_f" = pra._sex_f_sum,
+    "_race_b" = pra._race_b_sum,
+    "_race_h" = pra._race_h_sum,
+    "_race_w" = pra._race_w_sum,
+    "_race_o2" = pra._race_o2_sum,
+    "_jaildays" = pra._jaildays_sum,
+   -- "_cost" = pra._cost_sum,
+    "_charge_f" = pra._charge_f_sum,
+    "_charge_m" = pra._charge_m_sum,
+    "_charge_o" = pra._charge_o_sum
+from
+(
+    select     slug, 
+            count(*) _bookings_sum,
+            sum("_sex_m") _sex_m_sum,
+            sum("_sex_f") _sex_f_sum,
+            sum("_race_b") _race_b_sum,
+            sum("_race_h") _race_h_sum,
+            sum("_race_w") _race_w_sum,
+            sum("_race_o2") _race_o2_sum,
+            sum("_jaildays") _jaildays_sum,
+           -- sum("_cost") _cost_sum,
+            sum("_charge_f") _charge_f_sum,
+            sum("_charge_m") _charge_m_sum,
+            sum("_charge_o") _charge_o_sum
+    from lapd_pra3_shp
+    group by slug
+) pra
+where lapd_n.slug = pra.slug;
