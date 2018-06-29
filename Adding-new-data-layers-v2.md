@@ -1,9 +1,10 @@
 - create csv table that includes the following fields:
-	id,slug,name,pop2010,pop2010_18,_bookings,_jaildays,_cost,_sex_m,_sex_f,_race_h,_race_b,_race_w,_race_o2,_charge_m,_charge_f,_charge_o
+`id,slug,name,pop2010,pop2010_18,_bookings,_jaildays,_cost,_sex_m,_sex_f,_race_h,_race_b,_race_w,_race_o2,_charge_m,_charge_f,_charge_o`
 - convert csv to json (https://www.csvjson.com/csv2json)
 - open the json file, and add the variable name in front:
+```javascript
 	lasd_2012_2017_by_neighborhoods = [
-	  {
+	{
 		"id": 112,
 		"slug": "larchmont",
 		"name": "Larchmont",
@@ -21,12 +22,14 @@
 		"_charge_m": 14,
 		"_charge_f": 11,
 		"_charge_o": 1
-	  },
+	},
+```
 - save it in the data directory with the name of the variable name and a .js extension (ex: lasd_2012_2017_by_neighborhoods.js)
-- open mdbla.config.js
+- open `mdbla.config.js`
 - add the following:
-	$.getScript( "data/lasd_2012_2017_by_neighborhoods.js" ),
+	`$.getScript( "data/lasd_2012_2017_by_neighborhoods.js" ),`
 - under mdbla.datalayers, add the following (change accordingly):
+```javascript
 		{
 			title: 			"LASD 2012-2017 by Neighborhoods",
 			department: 	"LASD",
@@ -36,6 +39,6 @@
 			geography: 		neighborhoods,
 			datavar: 		lasd_2012_2017_by_neighborhoods
 		},
-
+```
 ** Note:
 - identifyers for region should be changed to "region" instead of "slug" in the json file. same with "assembly"
