@@ -28,16 +28,16 @@
 - open `mdbla.config.js`
 - add the following:
 	`$.getScript( "data/lasd_2012_2017_by_neighborhoods.js" ),`
-- under mdbla.datalayers, add the following (change accordingly):
+- under mdbla.datalayers, add the following (change accordingly**):
 ```javascript
 		{
-			title: 			"LASD 2012-2017 by Neighborhoods",
+			title: 		"LASD 2012-2017 by Neighborhoods",
 			department: 	"LASD",
-			years: 			"2012-2017",
-			identifyer: 	'slug',
+			years: 		"2012-2017",
+			identifyer: 	"slug",
 			geographyname: 	"Neighborhoods",
-			geography: 		neighborhoods,
-			datavar: 		lasd_2012_2017_by_neighborhoods
+			geography: 	neighborhoods,
+			datavar: 	lasd_2012_2017_by_neighborhoods
 		},
 ```
 ** Note:
