@@ -28,9 +28,9 @@ The following workflow describes the process of updating or adding new data laye
 ```
 - save it in the data directory with the name of the variable name and a .js extension (ex: lasd_2012_2017_by_neighborhoods.js)
 - open `maproomv3/js/mdbla.config.js`
-- add the following:
+- add the following (around line 54):
 	`$.getScript( "data/lasd_2012_2017_by_neighborhoods.js" ),`
-- under mdbla.datalayers, add the following (change accordingly**):
+- under `mdbla.datalayers` (around line 182), add the following (change accordingly**):
 ```javascript
 		{
 			title: 		"LASD 2012-2017 by Neighborhoods",
