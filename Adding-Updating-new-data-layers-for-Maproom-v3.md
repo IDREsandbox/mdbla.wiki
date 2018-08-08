@@ -3,7 +3,7 @@ The following workflow describes the process of updating or adding new data laye
 - create csv table that includes the following fields:
 `id,slug,name,pop2010,pop2010_18,_bookings,_jaildays,_cost,_sex_m,_sex_f,_race_h,_race_b,_race_w,_race_o2,_charge_m,_charge_f,_charge_o`
 - convert csv to json (https://www.csvjson.com/csv2json)
-- open the json file, and add the variable name in front:
+- open the json file in a text editor (ie. Atom or Sublime), and add the variable name in front:
 ```javascript
 	lasd_2012_2017_by_neighborhoods = [
 	{
