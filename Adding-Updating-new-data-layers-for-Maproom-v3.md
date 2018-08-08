@@ -1,9 +1,9 @@
-The following workflow describes the process of updating or adding new data layers to the Million Dollar Hoods maproom. Data must first be exported as a csv file, which is then converted to a geojson format for the web map.
+The following workflow describes the process of updating or adding new data layers to the Million Dollar Hoods maproom. Data must first be exported as a csv file, which is then converted to a json format for the web map.
 
 - create csv table that includes the following fields:
 `id,slug,name,pop2010,pop2010_18,_bookings,_jaildays,_cost,_sex_m,_sex_f,_race_h,_race_b,_race_w,_race_o2,_charge_m,_charge_f,_charge_o`
 - convert csv to json (https://www.csvjson.com/csv2json)
-- open the json file in a text editor (ie. Atom or Sublime), and add the variable name in front:
+- there is a small edit that needs to be applied to the json file.  open the json file in a text editor (ie. Atom or Sublime), and add the variable name in front. The variable name should be the same as the file name, and should have the following nomenclature (lasd_2012_2017_by_neighborhoods):
 ```javascript
 	lasd_2012_2017_by_neighborhoods = [
 	{
